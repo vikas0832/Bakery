@@ -1,0 +1,21 @@
+@media(max-width: 990px){
+    .middle-conatiner-top{
+        display: none;
+       
+    }
+    header ul{
+        flex-direction: column;
+        width: 30%;
+        height: 100vh;
+        left: -100%;
+        top: 0px;
+        position: absolute;
+        background-color: rgba(0, 0, 0, 0.5);
+        padding: 20px;
+        color: white;
+         z-index: 998;
+    }
+    #togglebttn{
+    display: block;
+}
+}

@@ -1,5 +1,73 @@
-*{
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
     padding: 0px;
     margin: 0px;
-    
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+}
+
+#topSection {
+    width: 100%;
+    height: 100vh;
+    background-image: url('../img/banner-bg.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.overlay {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(4, 9, 30, 0.5);
+}
+
+.middle-container {
+    max-width: 1140px;
+    height: 100%;
+    margin: auto;
+}
+
+.middle-conatiner-top {
+    width: 100%;
+    padding: 15px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+.middle-container-top-cnotent {
+    display: flex;
+    gap: 20px;
+}
+
+header {
+    width: 100%;
+    background-color: white;
+    padding: 12px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;    
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    text-transform: uppercase;
+    color: #0f0d0d;
+    font-size: 14px;
+    transition: 400ms;
+}
+#togglebttn{
+    display: none;
+    cursor: pointer;
+}
+.open{
+    left: 0px !important;
 }
